@@ -12,3 +12,5 @@ footer { margin-top:48px; padding-top:16px; border-top:1px solid var(--line); }
 table { width:100%; border-collapse:collapse; margin:8px 0 16px; font-size:.95rem; }
 th, td { border:1px solid var(--line); padding:6px 8px; text-align:left; vertical-align:top; }
 th { color:var(--muted); font-weight:600; }
+footer .biz { color:var(--muted); font-size:.85rem; line-height:1.6; margin:8px 0 0; }
+footer nav { font-size:.95rem; }
